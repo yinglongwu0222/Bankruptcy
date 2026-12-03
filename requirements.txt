@@ -1,0 +1,15 @@
+# --- Core Data Stack ---
+pandas==2.2.0
+numpy==1.26.0
+
+# --- Machine Learning & Actuarial Core ---
+scikit-learn==1.4.0
+imbalanced-learn==0.12.0
+xgboost==2.0.3
+
+# --- Statistical Testing & Math ---
+statsmodels==0.14.1
+
+# --- Visualization ---
+matplotlib==3.8.2
+seaborn==0.13.2
